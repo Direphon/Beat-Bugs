@@ -1,0 +1,4301 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2429112154555856189
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2994067321134609076}
+  - component: {fileID: 822947398245852481}
+  - component: {fileID: 3172890717544958123}
+  m_Layer: 0
+  m_Name: Mosquito Musical Spawner Listener
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2994067321134609076
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2429112154555856189}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3538255635161201431}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &822947398245852481
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2429112154555856189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af74084218813c54f83993fb81e55a37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSourcePlus: {fileID: 3858477769576223875}
+  targetTransform: {fileID: 2994067321134609076}
+  reactionComponents:
+  - {fileID: 3172890717544958123}
+--- !u!114 &3172890717544958123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2429112154555856189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67cb3e0694bf4f14e926b952981cf99e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  name: Call Event On Beats!
+  info: Calls a UnityEvent every time a beat is detected (Play Mode Only).
+  onBeatDetected:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  sensitivity: 0.24606377
+  frequencyRangeAndThreshold: {x: 19000, y: 24000, z: 0, w: 0.04}
+  isActive: 1
+  beatCooldown: 1
+--- !u!1 &4293463162426568262
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 206997670086603758}
+  - component: {fileID: 110749598613035048}
+  - component: {fileID: 1582475299933007598}
+  m_Layer: 0
+  m_Name: Ant Musical Spawner Listener
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &206997670086603758
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4293463162426568262}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3538255635161201431}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &110749598613035048
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4293463162426568262}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af74084218813c54f83993fb81e55a37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSourcePlus: {fileID: 3858477769576223875}
+  targetTransform: {fileID: 206997670086603758}
+  reactionComponents:
+  - {fileID: 1582475299933007598}
+--- !u!114 &1582475299933007598
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4293463162426568262}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67cb3e0694bf4f14e926b952981cf99e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  name: Call Event On Beats!
+  info: Calls a UnityEvent every time a beat is detected (Play Mode Only).
+  onBeatDetected:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  sensitivity: 0.24606377
+  frequencyRangeAndThreshold: {x: 19000, y: 24000, z: 0, w: 0.04}
+  isActive: 1
+  beatCooldown: 1
+--- !u!1 &5074107266767456251
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3988046118055127611}
+  - component: {fileID: 484742790274162956}
+  - component: {fileID: 2955371299232333152}
+  m_Layer: 0
+  m_Name: Cricket Musical Spawner Listener
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3988046118055127611
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5074107266767456251}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3538255635161201431}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &484742790274162956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5074107266767456251}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af74084218813c54f83993fb81e55a37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSourcePlus: {fileID: 3858477769576223875}
+  targetTransform: {fileID: 3988046118055127611}
+  reactionComponents:
+  - {fileID: 2955371299232333152}
+--- !u!114 &2955371299232333152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5074107266767456251}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67cb3e0694bf4f14e926b952981cf99e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  name: Call Event On Beats!
+  info: Calls a UnityEvent every time a beat is detected (Play Mode Only).
+  onBeatDetected:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  sensitivity: 0.24606377
+  frequencyRangeAndThreshold: {x: 19000, y: 24000, z: 0, w: 0.04}
+  isActive: 1
+  beatCooldown: 1
+--- !u!1 &5817163372338042300
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8547380626963296680}
+  - component: {fileID: 7761527062338662850}
+  - component: {fileID: 3239799847762071116}
+  m_Layer: 0
+  m_Name: Roach Musical Spawner Listener
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8547380626963296680
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5817163372338042300}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3538255635161201431}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7761527062338662850
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5817163372338042300}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af74084218813c54f83993fb81e55a37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSourcePlus: {fileID: 3858477769576223875}
+  targetTransform: {fileID: 8547380626963296680}
+  reactionComponents:
+  - {fileID: 3239799847762071116}
+--- !u!114 &3239799847762071116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5817163372338042300}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67cb3e0694bf4f14e926b952981cf99e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  name: Call Event On Beats!
+  info: Calls a UnityEvent every time a beat is detected (Play Mode Only).
+  onBeatDetected:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  sensitivity: 0.24606377
+  frequencyRangeAndThreshold: {x: 19000, y: 24000, z: 0, w: 0.04}
+  isActive: 1
+  beatCooldown: 2
+--- !u!1 &6537354810853374121
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3538255635161201431}
+  m_Layer: 0
+  m_Name: Song Settings
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &3538255635161201431
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6537354810853374121}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -40.453827, y: -105.11018, z: -2.7908912}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4500508600499996256}
+  - {fileID: 3702633925494428358}
+  - {fileID: 206997670086603758}
+  - {fileID: 3988046118055127611}
+  - {fileID: 3813810070383973460}
+  - {fileID: 2994067321134609076}
+  - {fileID: 8547380626963296680}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7109786434819271579
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4500508600499996256}
+  - component: {fileID: 269604556939147253}
+  - component: {fileID: 1182656003651625141}
+  - component: {fileID: 6984186338635666191}
+  - component: {fileID: 4768714914008991434}
+  - component: {fileID: 5977511668931807691}
+  m_Layer: 0
+  m_Name: EventSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4500508600499996256
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7109786434819271579}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -320.07346, y: -138.22952, z: 2.852504}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3538255635161201431}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &269604556939147253
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7109786434819271579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_FirstSelected: {fileID: 0}
+  m_sendNavigationEvents: 1
+  m_DragThreshold: 10
+--- !u!114 &1182656003651625141
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7109786434819271579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f231c4fb786f3946a6b90b886c48677, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_SendPointerHoverToParent: 1
+  m_HorizontalAxis: Horizontal
+  m_VerticalAxis: Vertical
+  m_SubmitButton: Submit
+  m_CancelButton: Cancel
+  m_InputActionsPerSecond: 10
+  m_RepeatDelay: 0.5
+  m_ForceModuleActive: 0
+--- !u!114 &6984186338635666191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7109786434819271579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af74084218813c54f83993fb81e55a37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSourcePlus: {fileID: 3858477769576223875}
+  targetTransform: {fileID: 0}
+  reactionComponents:
+  - {fileID: 4768714914008991434}
+--- !u!114 &4768714914008991434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7109786434819271579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67cb3e0694bf4f14e926b952981cf99e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  name: Call Event On Beats!
+  info: Calls a UnityEvent every time a beat is detected (Play Mode Only).
+  onBeatDetected:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 5977511668931807691}
+        m_TargetAssemblyTypeName: AllTowers, Assembly-CSharp
+        m_MethodName: FireOnBeat
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  sensitivity: 0.031484045
+  frequencyRangeAndThreshold: {x: 0, y: 2739.6116, z: 0, w: 0.04800003}
+  isActive: 1
+  beatCooldown: 0.2
+--- !u!114 &5977511668931807691
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7109786434819271579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4dbd3d8b09e26d94b886d9640d7831b9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!1 &7296582219278215080
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3813810070383973460}
+  - component: {fileID: 499640146972744771}
+  - component: {fileID: 6694452673747500800}
+  m_Layer: 0
+  m_Name: Fly Musical Spawner Listener
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3813810070383973460
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7296582219278215080}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3538255635161201431}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &499640146972744771
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7296582219278215080}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af74084218813c54f83993fb81e55a37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSourcePlus: {fileID: 3858477769576223875}
+  targetTransform: {fileID: 3813810070383973460}
+  reactionComponents:
+  - {fileID: 6694452673747500800}
+--- !u!114 &6694452673747500800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7296582219278215080}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67cb3e0694bf4f14e926b952981cf99e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  name: Call Event On Beats!
+  info: Calls a UnityEvent every time a beat is detected (Play Mode Only).
+  onBeatDetected:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  sensitivity: 0.24606377
+  frequencyRangeAndThreshold: {x: 19000, y: 24000, z: 0, w: 0.04}
+  isActive: 1
+  beatCooldown: 1
+--- !u!1 &9108980102355381109
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3702633925494428358}
+  - component: {fileID: 2663256407551355839}
+  - component: {fileID: 3858477769576223875}
+  m_Layer: 0
+  m_Name: Song To Play
+  m_TagString: Song
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3702633925494428358
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9108980102355381109}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -317.04312, y: -137.02237, z: 2.7848234}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3538255635161201431}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &2663256407551355839
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9108980102355381109}
+  m_Enabled: 0
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: dabbad28ccfa5244aa8aef0e8afe882f, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 2
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: -30.000002
+      outSlope: -30.000002
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.01
+      value: 0.7
+      inSlope: -25
+      outSlope: -25
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.025
+      value: 0.4
+      inSlope: -13.999999
+      outSlope: -13.999999
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.05
+      value: 0.2
+      inSlope: -5.666667
+      outSlope: -5.666667
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.08
+      value: 0.1
+      inSlope: -2.166667
+      outSlope: -2.166667
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.11
+      value: 0.07
+      inSlope: -0.6052632
+      outSlope: -0.6052632
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.3
+      value: 0.03
+      inSlope: -0.12669173
+      outSlope: -0.12669173
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: -0.042857144
+      outSlope: -0.042857144
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0.5
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &3858477769576223875
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9108980102355381109}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f59bce94ae44b05479ee20cdae0b092a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSource: {fileID: 2663256407551355839}
+  sampleSize: 1024
+  spectrumData:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  rmsValue: 0
+  markers: []
+  playheadPosition: 0
+  canUpdate: 0
+  audioCurves:
+  - serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: -30.000002
+      outSlope: -30.000002
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.01
+      value: 0.7
+      inSlope: -25
+      outSlope: -25
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.025
+      value: 0.4
+      inSlope: -13.999999
+      outSlope: -13.999999
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.05
+      value: 0.2
+      inSlope: -5.666667
+      outSlope: -5.666667
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.08
+      value: 0.1
+      inSlope: -2.166667
+      outSlope: -2.166667
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.11
+      value: 0.07
+      inSlope: -0.6052632
+      outSlope: -0.6052632
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.3
+      value: 0.03
+      inSlope: -0.12669173
+      outSlope: -0.12669173
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: -0.042857144
+      outSlope: -0.042857144
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  - serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0.5
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  - serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  - serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  hasBeenInitialized: 1
+  showAudioSource: 0
+  showWaveformTimeline: 0
+  skipCustomDestruction: 0
+  reactorsShouldListen: 1
+  precomputedRMSValues:
+  - 0.07275423
+  - 0.12533933
+  - 0.119786784
+  - 0.09058153
+  - 0.09767377
+  - 0.099594705
+  - 0.088655405
+  - 0.10470547
+  - 0.11456275
+  - 0.1186894
+  - 0.110204004
+  - 0.13972072
+  - 0.12401933
+  - 0.13511395
+  - 0.13848214
+  - 0.13866948
+  - 0.15081143
+  - 0.15205611
+  - 0.10988836
+  - 0.09154685
+  - 0.20036754
+  - 0.12801063
+  - 0.12408375
+  - 0.11866962
+  - 0.10383469
+  - 0.25115922
+  - 0.2483927
+  - 0.25001624
+  - 0.19247076
+  - 0.20347251
+  - 0.19135746
+  - 0.21848495
+  - 0.2282252
+  - 0.19413117
+  - 0.19592318
+  - 0.18455322
+  - 0.18857996
+  - 0.19307578
+  - 0.18835844
+  - 0.14532106
+  - 0.041520502
+  - 0.000040734198
+  - 0.4075295
+  - 0.27033037
+  - 0.22640325
+  - 0.20866656
+  - 0.30769163
+  - 0.38810778
+  - 0.3384777
+  - 0.22687955
+  - 0.4243511
+  - 0.34707803
+  - 0.28759772
+  - 0.36257207
+  - 0.24570672
+  - 0.009826652
+  - 0.0065717413
+  - 0.36769286
+  - 0.3608791
+  - 0.22745083
+  - 0.36064076
+  - 0.29200384
+  - 0.21997873
+  - 0.0055377963
+  - 0.06570349
+  - 0.4136179
+  - 0.40118852
+  - 0.25248337
+  - 0.31030416
+  - 0.36064655
+  - 0.22321805
+  - 0.42808822
+  - 0.34861887
+  - 0.27925324
+  - 0.3741675
+  - 0.25683847
+  - 0.15376912
+  - 0.1297887
+  - 0.31149086
+  - 0.34140617
+  - 0.21308604
+  - 0.3268509
+  - 0.2768552
+  - 0.21696731
+  - 0.38966185
+  - 0.39224342
+  - 0.35819077
+  - 0.30276734
+  - 0.3665158
+  - 0.38182122
+  - 0.32973576
+  - 0.23969814
+  - 0.41602796
+  - 0.34246272
+  - 0.2409819
+  - 0.38292387
+  - 0.26675293
+  - 0.060337026
+  - 0.08349719
+  - 0.33896998
+  - 0.37317163
+  - 0.19915923
+  - 0.35920134
+  - 0.30352083
+  - 0.23836099
+  - 0.0057822415
+  - 0.0046107657
+  - 0.3789485
+  - 0.41380104
+  - 0.29278558
+  - 0.29165483
+  - 0.36042455
+  - 0.24652515
+  - 0.41649106
+  - 0.3426506
+  - 0.24360146
+  - 0.38527384
+  - 0.278823
+  - 0.14780879
+  - 0.13201208
+  - 0.29645345
+  - 0.31700975
+  - 0.19932593
+  - 0.33404547
+  - 0.29661703
+  - 0.2647613
+  - 0.34525838
+  - 0.32223764
+  - 0.26578614
+  - 0.2705184
+  - 0.2542834
+  - 0.38669488
+  - 0.31301808
+  - 0.26970887
+  - 0.391074
+  - 0.33213842
+  - 0.22147071
+  - 0.3913241
+  - 0.27448228
+  - 0.16270031
+  - 0.1494827
+  - 0.3054715
+  - 0.3740053
+  - 0.18299177
+  - 0.38885513
+  - 0.2965124
+  - 0.25720045
+  - 0.006647248
+  - 0.0043965974
+  - 0.33936238
+  - 0.41842255
+  - 0.28364572
+  - 0.2524697
+  - 0.3590348
+  - 0.27088204
+  - 0.3673731
+  - 0.3548544
+  - 0.19317496
+  - 0.43333697
+  - 0.30818525
+  - 0.17949882
+  - 0.16575947
+  - 0.2805112
+  - 0.3607811
+  - 0.22999066
+  - 0.3715578
+  - 0.28830442
+  - 0.2459254
+  - 0.3430678
+  - 0.30644828
+  - 0.35346845
+  - 0.35242894
+  - 0.32083425
+  - 0.39063635
+  - 0.3138517
+  - 0.27890915
+  - 0.3486636
+  - 0.36125457
+  - 0.16877249
+  - 0.4281176
+  - 0.2795865
+  - 0.14760527
+  - 0.08715592
+  - 0.29164755
+  - 0.3708508
+  - 0.18918027
+  - 0.37625468
+  - 0.31602675
+  - 0.27781844
+  - 0.33337572
+  - 0.30345413
+  - 0.32507962
+  - 0.40592894
+  - 0.30825758
+  - 0.2190267
+  - 0.36688614
+  - 0.2906361
+  - 0.3408287
+  - 0.3689249
+  - 0.18818086
+  - 0.43875498
+  - 0.29238296
+  - 0.16370137
+  - 0.21251304
+  - 0.2722502
+  - 0.3253514
+  - 0.2566863
+  - 0.3510217
+  - 0.17718536
+  - 0.12931575
+  - 0.29577225
+  - 0.3729593
+  - 0.2760052
+  - 0.26502278
+  - 0.16939329
+  - 0.40610734
+  - 0.33075303
+  - 0.3130206
+  - 0.33651215
+  - 0.36689216
+  - 0.2075448
+  - 0.42693263
+  - 0.28909335
+  - 0.14397368
+  - 0.18806292
+  - 0.27610672
+  - 0.3724954
+  - 0.22124863
+  - 0.35333622
+  - 0.3316126
+  - 0.2831263
+  - 0.03129946
+  - 0.013370287
+  - 0.2983258
+  - 0.40649787
+  - 0.3218805
+  - 0.19139218
+  - 0.38183856
+  - 0.31861112
+  - 0.32465178
+  - 0.36904007
+  - 0.21916297
+  - 0.42211977
+  - 0.30691996
+  - 0.20306104
+  - 0.2090694
+  - 0.25691357
+  - 0.35009408
+  - 0.22049086
+  - 0.3289141
+  - 0.3073325
+  - 0.27377814
+  - 0.28239602
+  - 0.38254988
+  - 0.32232597
+  - 0.32992935
+  - 0.3028363
+  - 0.37667271
+  - 0.35214594
+  - 0.31567323
+  - 0.3101755
+  - 0.3647504
+  - 0.22131993
+  - 0.40977976
+  - 0.29470643
+  - 0.16805318
+  - 0.14707814
+  - 0.26480886
+  - 0.37201822
+  - 0.2687365
+  - 0.34156767
+  - 0.3401494
+  - 0.29180732
+  - 0.079531595
+  - 0.014190089
+  - 0.28303847
+  - 0.4302125
+  - 0.31829545
+  - 0.17703412
+  - 0.40023914
+  - 0.337111
+  - 0.2885831
+  - 0.39065874
+  - 0.2413961
+  - 0.407673
+  - 0.31344154
+  - 0.26972607
+  - 0.2429984
+  - 0.29425216
+  - 0.39161023
+  - 0.29094085
+  - 0.35475314
+  - 0.34938815
+  - 0.319132
+  - 0.21685147
+  - 0.26374477
+  - 0.25746763
+  - 0.27188545
+  - 0.18445414
+  - 0.042212732
+  - 0.37322155
+  - 0.36609337
+  - 0.24525777
+  - 0.36662704
+  - 0.2830164
+  - 0.32383206
+  - 0.3356722
+  - 0.19745168
+  - 0.09204419
+  - 0.2552059
+  - 0.35558867
+  - 0.28810596
+  - 0.35279462
+  - 0.3503537
+  - 0.29270512
+  - 0.14059018
+  - 0.026350692
+  - 0.25265443
+  - 0.37688056
+  - 0.3375854
+  - 0.19394505
+  - 0.37489724
+  - 0.36771953
+  - 0.21407835
+  - 0.3918069
+  - 0.30175096
+  - 0.29229397
+  - 0.35520288
+  - 0.21566215
+  - 0.22266193
+  - 0.22752441
+  - 0.36735132
+  - 0.29879904
+  - 0.3100451
+  - 0.3321815
+  - 0.29739472
+  - 0.23163709
+  - 0.40885147
+  - 0.31574073
+  - 0.41893333
+  - 0.33689037
+  - 0.3846871
+  - 0.37269548
+  - 0.36158165
+  - 0.24925357
+  - 0.4061374
+  - 0.29998836
+  - 0.35463962
+  - 0.35068798
+  - 0.2394103
+  - 0.16626939
+  - 0.24207394
+  - 0.38898477
+  - 0.32122412
+  - 0.3120169
+  - 0.34299907
+  - 0.3143235
+  - 0.17982389
+  - 0.027527342
+  - 0.21280617
+  - 0.45624
+  - 0.36544988
+  - 0.19144802
+  - 0.38113797
+  - 0.36149368
+  - 0.2910663
+  - 0.40547684
+  - 0.33306152
+  - 0.35768247
+  - 0.35393608
+  - 0.23881438
+  - 0.07674824
+  - 0.16732527
+  - 0.34184548
+  - 0.2818696
+  - 0.2778184
+  - 0.33340698
+  - 0.3038714
+  - 0.23237972
+  - 0.42173648
+  - 0.28449592
+  - 0.26253104
+  - 0.2042765
+  - 0.3518687
+  - 0.38217205
+  - 0.36990637
+  - 0.25092584
+  - 0.40873227
+  - 0.32359308
+  - 0.33196202
+  - 0.35898158
+  - 0.25442415
+  - 0.1541018
+  - 0.12909861
+  - 0.37969238
+  - 0.34871405
+  - 0.29232684
+  - 0.3437382
+  - 0.2983168
+  - 0.18165454
+  - 0.15094712
+  - 0.22493649
+  - 0.4300963
+  - 0.3921836
+  - 0.2169688
+  - 0.3570513
+  - 0.35861638
+  - 0.23614526
+  - 0.4311229
+  - 0.36779183
+  - 0.3413479
+  - 0.36946353
+  - 0.2667867
+  - 0.21510343
+  - 0.17058185
+  - 0.34709632
+  - 0.30762798
+  - 0.25077465
+  - 0.36071545
+  - 0.28660774
+  - 0.24392828
+  - 0.43418625
+  - 0.305263
+  - 0.39966783
+  - 0.32803982
+  - 0.3748365
+  - 0.3908028
+  - 0.36219832
+  - 0.22705726
+  - 0.4300228
+  - 0.36500075
+  - 0.31200197
+  - 0.36657274
+  - 0.27312908
+  - 0.15330426
+  - 0.12209288
+  - 0.37514552
+  - 0.36036095
+  - 0.24204327
+  - 0.35533193
+  - 0.29212287
+  - 0.22761677
+  - 0.1870565
+  - 0.20637693
+  - 0.4083269
+  - 0.35320464
+  - 0.29673874
+  - 0.31449434
+  - 0.36649323
+  - 0.27132717
+  - 0.37927175
+  - 0.38432312
+  - 0.28524852
+  - 0.35763472
+  - 0.34390426
+  - 0.25385615
+  - 0.21903665
+  - 0.20570886
+  - 0.2613578
+  - 0.18712376
+  - 0.16217877
+  - 0.20716627
+  - 0.15595149
+  - 0.38865492
+  - 0.34239864
+  - 0.32972634
+  - 0.2738038
+  - 0.28312978
+  - 0.3966252
+  - 0.3725143
+  - 0.3012599
+  - 0.4183559
+  - 0.33933228
+  - 0.26839525
+  - 0.38254985
+  - 0.295074
+  - 0.2505056
+  - 0.17961274
+  - 0.33520028
+  - 0.41074836
+  - 0.23347503
+  - 0.3709859
+  - 0.3068037
+  - 0.23351581
+  - 0.19820584
+  - 0.19046889
+  - 0.41021442
+  - 0.3939563
+  - 0.29703796
+  - 0.33940798
+  - 0.3730387
+  - 0.23747936
+  - 0.41397104
+  - 0.35889825
+  - 0.2742418
+  - 0.3738666
+  - 0.2855669
+  - 0.21230194
+  - 0.13757414
+  - 0.29635474
+  - 0.33345258
+  - 0.21614805
+  - 0.3720959
+  - 0.3025705
+  - 0.23664819
+  - 0.3799122
+  - 0.34136263
+  - 0.41037005
+  - 0.36195144
+  - 0.35004354
+  - 0.38325295
+  - 0.37309545
+  - 0.28148845
+  - 0.39305753
+  - 0.35432094
+  - 0.2378725
+  - 0.3890969
+  - 0.31044737
+  - 0.22259001
+  - 0.15747117
+  - 0.31354657
+  - 0.39259493
+  - 0.23774235
+  - 0.377787
+  - 0.3012349
+  - 0.2600178
+  - 0.20938767
+  - 0.18385066
+  - 0.37406397
+  - 0.4266231
+  - 0.32948896
+  - 0.3003771
+  - 0.36271864
+  - 0.2956314
+  - 0.41633552
+  - 0.36205056
+  - 0.2539795
+  - 0.40025038
+  - 0.28252932
+  - 0.20015888
+  - 0.19197282
+  - 0.29476148
+  - 0.35049
+  - 0.22143343
+  - 0.37622133
+  - 0.30667973
+  - 0.25478938
+  - 0.3312144
+  - 0.34817985
+  - 0.29073048
+  - 0.31974757
+  - 0.2781556
+  - 0.4125391
+  - 0.36466986
+  - 0.31218994
+  - 0.3719847
+  - 0.35580373
+  - 0.20938459
+  - 0.41952017
+  - 0.31874225
+  - 0.21603365
+  - 0.19132093
+  - 0.31214145
+  - 0.39166746
+  - 0.218028
+  - 0.3835041
+  - 0.31014037
+  - 0.26183286
+  - 0.15187952
+  - 0.2215496
+  - 0.37163374
+  - 0.439274
+  - 0.34330386
+  - 0.31281173
+  - 0.38305598
+  - 0.30841312
+  - 0.36574873
+  - 0.39529443
+  - 0.25480315
+  - 0.43571347
+  - 0.32231203
+  - 0.2441696
+  - 0.26954433
+  - 0.28529176
+  - 0.35870558
+  - 0.24321201
+  - 0.38507473
+  - 0.30861562
+  - 0.26697332
+  - 0.3360588
+  - 0.4280651
+  - 0.39901263
+  - 0.36523247
+  - 0.35330683
+  - 0.4072727
+  - 0.37685537
+  - 0.3262583
+  - 0.36477333
+  - 0.36753863
+  - 0.2183874
+  - 0.42634073
+  - 0.29820877
+  - 0.13881159
+  - 0.20706122
+  - 0.2939659
+  - 0.36698887
+  - 0.2353411
+  - 0.36907628
+  - 0.333626
+  - 0.27484322
+  - 0.111742675
+  - 0.19000651
+  - 0.3195221
+  - 0.41311997
+  - 0.3083614
+  - 0.2192208
+  - 0.3921862
+  - 0.30323818
+  - 0.34263712
+  - 0.33823282
+  - 0.20499526
+  - 0.4470831
+  - 0.34813613
+  - 0.2354344
+  - 0.2299691
+  - 0.23496442
+  - 0.2729777
+  - 0.20816314
+  - 0.20506528
+  - 0.1841851
+  - 0.08056363
+  - 0.28594527
+  - 0.36929157
+  - 0.26762035
+  - 0.3073766
+  - 0.17108
+  - 0.40900758
+  - 0.38946888
+  - 0.34262452
+  - 0.34162647
+  - 0.3772266
+  - 0.24652898
+  - 0.41173875
+  - 0.31401786
+  - 0.17770518
+  - 0.14837891
+  - 0.28681755
+  - 0.38423643
+  - 0.25462258
+  - 0.36112556
+  - 0.3432748
+  - 0.3006788
+  - 0.0982367
+  - 0.056162775
+  - 0.2902086
+  - 0.41400886
+  - 0.3434823
+  - 0.22360146
+  - 0.39545602
+  - 0.34347513
+  - 0.31630906
+  - 0.3788557
+  - 0.2664716
+  - 0.4227909
+  - 0.33102658
+  - 0.23295987
+  - 0.25455952
+  - 0.30202284
+  - 0.3725534
+  - 0.30677873
+  - 0.34423622
+  - 0.3289672
+  - 0.2841695
+  - 0.28501025
+  - 0.39805812
+  - 0.34086427
+  - 0.33761773
+  - 0.30102903
+  - 0.37003
+  - 0.37292963
+  - 0.33999887
+  - 0.29611295
+  - 0.39153206
+  - 0.25570554
+  - 0.40387583
+  - 0.31399453
+  - 0.18531317
+  - 0.1761694
+  - 0.25499418
+  - 0.3848521
+  - 0.28209648
+  - 0.33527106
+  - 0.35097373
+  - 0.290412
+  - 0.28928038
+  - 0.35237938
+  - 0.2861048
+  - 0.4191398
+  - 0.32233337
+  - 0.22814897
+  - 0.3997205
+  - 0.35792595
+  - 0.29427972
+  - 0.3849481
+  - 0.30631065
+  - 0.38574928
+  - 0.34469455
+  - 0.18165517
+  - 0.2696526
+  - 0.26238427
+  - 0.35722485
+  - 0.2707471
+  - 0.29514483
+  - 0.35772958
+  - 0.3018429
+  - 0.25167605
+  - 0.39202943
+  - 0.2774884
+  - 0.2940858
+  - 0.20377593
+  - 0.3643953
+  - 0.3950819
+  - 0.35886115
+  - 0.2773761
+  - 0.40152827
+  - 0.2936255
+  - 0.36488208
+  - 0.34259835
+  - 0.18716702
+  - 0.19121848
+  - 0.23112653
+  - 0.38672495
+  - 0.3109498
+  - 0.3166137
+  - 0.3655553
+  - 0.28997868
+  - 0.18009108
+  - 0.060446013
+  - 0.24045289
+  - 0.41000193
+  - 0.34785557
+  - 0.25692713
+  - 0.38752764
+  - 0.36718646
+  - 0.2661323
+  - 0.38991705
+  - 0.3172655
+  - 0.35732207
+  - 0.348127
+  - 0.25665644
+  - 0.28560004
+  - 0.25708994
+  - 0.3873906
+  - 0.31481966
+  - 0.3094606
+  - 0.3536546
+  - 0.29585052
+  - 0.2488743
+  - 0.43612456
+  - 0.36215892
+  - 0.40193495
+  - 0.3322681
+  - 0.3685262
+  - 0.37485382
+  - 0.34041113
+  - 0.26968527
+  - 0.39216155
+  - 0.30951592
+  - 0.3416521
+  - 0.33756545
+  - 0.21874653
+  - 0.17987435
+  - 0.18224445
+  - 0.3890231
+  - 0.328028
+  - 0.28562465
+  - 0.36594218
+  - 0.29193926
+  - 0.19603662
+  - 0.05946099
+  - 0.20076148
+  - 0.4141248
+  - 0.35435537
+  - 0.25087672
+  - 0.35857636
+  - 0.33480826
+  - 0.24329945
+  - 0.41016838
+  - 0.29183602
+  - 0.3603156
+  - 0.35656172
+  - 0.21037045
+  - 0.20085986
+  - 0.20100714
+  - 0.2335458
+  - 0.21071567
+  - 0.19300337
+  - 0.2620863
+  - 0.2225511
+  - 0.19987807
+  - 0.37082687
+  - 0.27779466
+  - 0.3800537
+  - 0.29614735
+  - 0.35384774
+  - 0.20609361
+  - 0.36521068
+  - 0.17267093
+  - 0.3049083
+  - 0.29562426
+  - 0.030256668
+  - 0.19080223
+  - 0.34107822
+  - 0.19547145
+  - 0.1391335
+  - 0.1539699
+  - 0.12372323
+  - 0.14288566
+  - 0.12999213
+  - 0.112707146
+  - 0.16829129
+  - 0.095504664
+  - 0.31783298
+  - 0.3415376
+  - 0.2773336
+  - 0.22831075
+  - 0.1005623
+  - 0.18258257
+  - 0.15510869
+  - 0.07336935
+  - 0.36736083
+  - 0.3141156
+  - 0.28241247
+  - 0.14644408
+  - 0.025546707
+  - 0.12433834
+  - 0.13905048
+  - 0.062790446
+  - 0.27546495
+  - 0.16778216
+  - 0.17167231
+  - 0.12011725
+  - 0.12538634
+  - 0.31276456
+  - 0.36375126
+  - 0.29159257
+  - 0.22424008
+  - 0.04214635
+  - 0.17746365
+  - 0.16385487
+  - 0.083126225
+  - 0.35395452
+  - 0.31975713
+  - 0.28635743
+  - 0.18494675
+  - 0.07514954
+  - 0.10031337
+  - 0.120543964
+  - 0.12235713
+  - 0.27185518
+  - 0.227024
+  - 0.14988723
+  - 0.19576956
+  - 0.18411899
+  - 0.2960438
+  - 0.358939
+  - 0.2904192
+  - 0.22542076
+  - 0.043162078
+  - 0.16948469
+  - 0.16774203
+  - 0.09375071
+  - 0.32405585
+  - 0.34787333
+  - 0.28523716
+  - 0.21503754
+  - 0.19719896
+  - 0.20803273
+  - 0.14960214
+  - 0.05671605
+  - 0.26176304
+  - 0.21173066
+  - 0.20172909
+  - 0.19134282
+  - 0.19751972
+  - 0.20277648
+  - 0.20465684
+  - 0.047445375
+  - 0.41986078
+  - 0.3378719
+  - 0.30848798
+  - 0.36312202
+  - 0.2729103
+  - 0.28636035
+  - 0.3754357
+  - 0.3393023
+  - 0.122400135
+  - 0.103418216
+  - 0.10485526
+  - 0.10161964
+  - 0.102143504
+  - 0.31209376
+  - 0.34633568
+  - 0.32195634
+  - 0.19275475
+  - 0.1610049
+  - 0.30729547
+  - 0.3926339
+  - 0.32280755
+  - 0.27714536
+  - 0.12364283
+  - 0.18994367
+  - 0.18411662
+  - 0.093419716
+  - 0.29504073
+  - 0.36303735
+  - 0.2903187
+  - 0.1888996
+  - 0.035001412
+  - 0.093403496
+  - 0.15870243
+  - 0.05135968
+  - 0.21770667
+  - 0.22090423
+  - 0.21115458
+  - 0.18896373
+  - 0.09571836
+  - 0.28013915
+  - 0.3753266
+  - 0.2937519
+  - 0.2665338
+  - 0.10744583
+  - 0.1592002
+  - 0.22795969
+  - 0.13047649
+  - 0.28573003
+  - 0.3550569
+  - 0.28281078
+  - 0.2087654
+  - 0.08206209
+  - 0.12389129
+  - 0.062409136
+  - 0.10579328
+  - 0.22463994
+  - 0.20149207
+  - 0.23830995
+  - 0.2441132
+  - 0.21646707
+  - 0.27033412
+  - 0.3771888
+  - 0.29174492
+  - 0.27582517
+  - 0.09472627
+  - 0.134508
+  - 0.21034698
+  - 0.10093183
+  - 0.27048522
+  - 0.36046016
+  - 0.2915222
+  - 0.23420681
+  - 0.18745513
+  - 0.24877338
+  - 0.16382371
+  - 0.07502444
+  - 0.20431496
+  - 0.15866585
+  - 0.109407395
+  - 0.14673692
+  - 0.15305285
+  - 0.15135996
+  - 0.12501727
+  - 0.0039743884
+  - 0.35106397
+  - 0.38134125
+  - 0.2529374
+  - 0.44162038
+  - 0.28205082
+  - 0.33218905
+  - 0.31212467
+  - 0.24998805
+  - 0.118914984
+  - 0.12188369
+  - 0.1443864
+  - 0.18951823
+  - 0.14151034
+  - 0.20332862
+  - 0.185884
+  - 0.1251789
+  - 0.14011292
+  - 0.14945643
+  - 0.22931498
+  - 0.36902428
+  - 0.25349453
+  - 0.25650036
+  - 0.1582355
+  - 0.11902959
+  - 0.3915746
+  - 0.37043223
+  - 0.23733155
+  - 0.3900349
+  - 0.2901201
+  - 0.30108267
+  - 0.3559744
+  - 0.17345859
+  - 0.22732173
+  - 0.27806807
+  - 0.392112
+  - 0.33268714
+  - 0.3619228
+  - 0.37361893
+  - 0.329219
+  - 0.2378836
+  - 0.21740784
+  - 0.30357054
+  - 0.3883432
+  - 0.32407874
+  - 0.19995104
+  - 0.38915965
+  - 0.40579978
+  - 0.2783347
+  - 0.39423195
+  - 0.31992668
+  - 0.30217645
+  - 0.38394532
+  - 0.2706817
+  - 0.24922204
+  - 0.22583663
+  - 0.34124565
+  - 0.28570396
+  - 0.3105718
+  - 0.33368775
+  - 0.28993222
+  - 0.21906914
+  - 0.38456964
+  - 0.30199927
+  - 0.42521825
+  - 0.3434464
+  - 0.39444536
+  - 0.3991643
+  - 0.35662672
+  - 0.2764949
+  - 0.39541948
+  - 0.32987997
+  - 0.35692006
+  - 0.3592859
+  - 0.20293625
+  - 0.19643816
+  - 0.2268815
+  - 0.4068618
+  - 0.33574933
+  - 0.3167212
+  - 0.3628579
+  - 0.31353703
+  - 0.18262467
+  - 0.19514123
+  - 0.26726374
+  - 0.45142192
+  - 0.3566952
+  - 0.19743171
+  - 0.3668789
+  - 0.37317577
+  - 0.2969909
+  - 0.41433105
+  - 0.34430698
+  - 0.3546239
+  - 0.35448053
+  - 0.25755045
+  - 0.16981335
+  - 0.17491071
+  - 0.34735072
+  - 0.2835662
+  - 0.2694903
+  - 0.33604273
+  - 0.29584354
+  - 0.21308829
+  - 0.40536854
+  - 0.2746458
+  - 0.24990155
+  - 0.23707867
+  - 0.34073108
+  - 0.36372805
+  - 0.36562252
+  - 0.22028767
+  - 0.4322653
+  - 0.36084425
+  - 0.3742384
+  - 0.3624753
+  - 0.23849623
+  - 0.1670333
+  - 0.23209682
+  - 0.40455553
+  - 0.35863075
+  - 0.28340468
+  - 0.36342463
+  - 0.30842414
+  - 0.19941281
+  - 0.18082547
+  - 0.22031526
+  - 0.42435518
+  - 0.41182932
+  - 0.28281695
+  - 0.37525362
+  - 0.36696404
+  - 0.20387344
+  - 0.42715213
+  - 0.37244132
+  - 0.35713
+  - 0.36762595
+  - 0.2890882
+  - 0.24925488
+  - 0.22294274
+  - 0.3472808
+  - 0.30761626
+  - 0.242377
+  - 0.3618833
+  - 0.3063136
+  - 0.22971517
+  - 0.45109388
+  - 0.36572275
+  - 0.4261632
+  - 0.36162788
+  - 0.41457218
+  - 0.3916947
+  - 0.35255098
+  - 0.2634302
+  - 0.42975175
+  - 0.34602165
+  - 0.30100194
+  - 0.39215356
+  - 0.28097406
+  - 0.17917655
+  - 0.17046894
+  - 0.36868903
+  - 0.34210062
+  - 0.2229035
+  - 0.35639033
+  - 0.33168805
+  - 0.25478083
+  - 0.18489954
+  - 0.19902822
+  - 0.39281347
+  - 0.355614
+  - 0.29701728
+  - 0.33594775
+  - 0.38432762
+  - 0.28135177
+  - 0.38393247
+  - 0.38077572
+  - 0.26663163
+  - 0.38420096
+  - 0.34157187
+  - 0.24562238
+  - 0.1548809
+  - 0.14806788
+  - 0.11456456
+  - 0.11210107
+  - 0.13684607
+  - 0.17990732
+  - 0.14578675
+  - 0.37045094
+  - 0.24679184
+  - 0.163603
+  - 0.15453659
+  - 0.13255033
+  - 0.15906006
+  - 0.111548886
+  - 0.07986606
+  - 0.3715858
+  - 0.20635802
+  - 0.14143917
+  - 0.1370842
+  - 0.13885014
+  - 0.12569295
+  - 0.093258634
+  - 0.14891239
+  - 0.16469881
+  - 0.08079568
+  - 0.11108784
+  - 0.1277381
+  - 0.124218985
+  - 0.3437673
+  - 0.22561596
+  - 0.12458493
+  - 0.1506506
+  - 0.099203974
+  - 0.14654614
+  - 0.13506886
+  - 0.07317052
+  - 0.36355203
+  - 0.22622092
+  - 0.14960888
+  - 0.118331626
+  - 0.11301656
+  - 0.1219522
+  - 0.054314654
+  - 0.08676003
+  - 0.14738235
+  - 0.07641139
+  - 0.10146181
+  - 0.12567666
+  - 0.12616782
+  - 0.3313505
+  - 0.25189298
+  - 0.1252178
+  - 0.089253254
+  - 0.077944785
+  - 0.14440264
+  - 0.106305584
+  - 0.062273595
+  - 0.3572314
+  - 0.23624001
+  - 0.14088611
+  - 0.13676332
+  - 0.14186673
+  - 0.13048299
+  - 0.09943903
+  - 0.14453523
+  - 0.15598468
+  - 0.084659964
+  - 0.115783215
+  - 0.14451654
+  - 0.13172844
+  - 0.3126743
+  - 0.2515969
+  - 0.12344319
+  - 0.13958241
+  - 0.103343554
+  - 0.14730361
+  - 0.12990864
+  - 0.0783763
+  - 0.33295387
+  - 0.21746278
+  - 0.113272354
+  - 0.07188051
+  - 0.07010755
+  - 0.09225245
+  - 0.106036365
+  - 0.1040439
+  - 0.17006683
+  - 0.110228084
+  - 0.11371905
+  - 0.11302561
+  - 0.107802235
+  - 0.31817913
+  - 0.296984
+  - 0.17202775
+  - 0.1595326
+  - 0.13848642
+  - 0.18475237
+  - 0.15403756
+  - 0.133948
+  - 0.336484
+  - 0.25758284
+  - 0.20269617
+  - 0.15148424
+  - 0.14855577
+  - 0.16003805
+  - 0.11986639
+  - 0.11673194
+  - 0.2332126
+  - 0.17874083
+  - 0.15245402
+  - 0.16314511
+  - 0.19825992
+  - 0.31318974
+  - 0.30640692
+  - 0.14247032
+  - 0.17998317
+  - 0.1331839
+  - 0.17443037
+  - 0.1650809
+  - 0.13616256
+  - 0.32625574
+  - 0.27204055
+  - 0.2038197
+  - 0.13763545
+  - 0.12907611
+  - 0.15832248
+  - 0.12785766
+  - 0.10784078
+  - 0.18915342
+  - 0.14352761
+  - 0.12991607
+  - 0.15195951
+  - 0.16394839
+  - 0.32047468
+  - 0.32415602
+  - 0.1615062
+  - 0.14751458
+  - 0.13035625
+  - 0.17435394
+  - 0.1626255
+  - 0.13531645
+  - 0.31594706
+  - 0.28649995
+  - 0.20248064
+  - 0.1469585
+  - 0.1407323
+  - 0.1676655
+  - 0.13270427
+  - 0.12288196
+  - 0.20418859
+  - 0.16193207
+  - 0.14120181
+  - 0.13587525
+  - 0.16096726
+  - 0.16162534
+  - 0.13424484
+  - 0.13392848
+  - 0.031802095
+  - 0.0052317153
+  - 0.049065147
+  - 0.1428725
+  - 0.13497992
+  - 0.07323194
+  - 0.008231164
+  - 0.020640463
+  - 0.12668517
+  - 0.11313042
+  - 0.07304492
+  - 0.047006283
+  - 0.08524619
+  - 0.22415343
+  - 0.16218041
+  - 0.23451392
+  - 0.1856379
+  - 0.1445859
+  - 0.31678495
+  - 0.3796649
+  - 0.3054646
+  - 0.31937155
+  - 0.15323898
+  - 0.41402075
+  - 0.4079414
+  - 0.36148858
+  - 0.3536558
+  - 0.38624248
+  - 0.2327432
+  - 0.40932208
+  - 0.315378
+  - 0.25266892
+  - 0.21725833
+  - 0.27525017
+  - 0.37821063
+  - 0.30670032
+  - 0.34234673
+  - 0.33633628
+  - 0.30783665
+  - 0.136608
+  - 0.21134014
+  - 0.3365294
+  - 0.4215741
+  - 0.34215203
+  - 0.2696247
+  - 0.39363474
+  - 0.3299008
+  - 0.30379835
+  - 0.39581046
+  - 0.26722777
+  - 0.39797848
+  - 0.28238901
+  - 0.23866129
+  - 0.20734863
+  - 0.2174494
+  - 0.33685738
+  - 0.24939764
+  - 0.31891868
+  - 0.3277734
+  - 0.29064888
+  - 0.2779725
+  - 0.3812033
+  - 0.3334106
+  - 0.37809452
+  - 0.3159072
+  - 0.38185987
+  - 0.37960795
+  - 0.353879
+  - 0.29514906
+  - 0.39594242
+  - 0.26258808
+  - 0.39309028
+  - 0.31367978
+  - 0.22841161
+  - 0.20165382
+  - 0.22793394
+  - 0.3688463
+  - 0.30524787
+  - 0.31966347
+  - 0.34252158
+  - 0.28780523
+  - 0.20024353
+  - 0.19973406
+  - 0.30286843
+  - 0.4232706
+  - 0.35816398
+  - 0.22740494
+  - 0.3903942
+  - 0.36042452
+  - 0.30247363
+  - 0.4010873
+  - 0.31085545
+  - 0.37062225
+  - 0.3279265
+  - 0.15877274
+  - 0.24599901
+  - 0.23777442
+  - 0.3492566
+  - 0.2945575
+  - 0.30023137
+  - 0.34984466
+  - 0.28701344
+  - 0.25725937
+  - 0.41067293
+  - 0.30412403
+  - 0.3337484
+  - 0.27449286
+  - 0.3814696
+  - 0.39467958
+  - 0.3780547
+  - 0.29104143
+  - 0.39521378
+  - 0.28213298
+  - 0.35173517
+  - 0.3601911
+  - 0.2327452
+  - 0.22249459
+  - 0.2109641
+  - 0.38009834
+  - 0.32899114
+  - 0.29838762
+  - 0.35205
+  - 0.28222618
+  - 0.16914926
+  - 0.20468412
+  - 0.30767065
+  - 0.43831754
+  - 0.3739563
+  - 0.26632065
+  - 0.39496592
+  - 0.36204746
+  - 0.27009
+  - 0.40666905
+  - 0.34202966
+  - 0.36869842
+  - 0.35473552
+  - 0.2567654
+  - 0.29965508
+  - 0.24111877
+  - 0.34151646
+  - 0.3247385
+  - 0.31331143
+  - 0.3545516
+  - 0.28988516
+  - 0.18604329
+  - 0.40815672
+  - 0.3828113
+  - 0.38386953
+  - 0.35188457
+  - 0.37509224
+  - 0.3569715
+  - 0.33312142
+  - 0.24536124
+  - 0.382592
+  - 0.32720885
+  - 0.36763605
+  - 0.34925622
+  - 0.26382616
+  - 0.24169134
+  - 0.22814654
+  - 0.3659216
+  - 0.3515489
+  - 0.29660204
+  - 0.3646847
+  - 0.32385743
+  - 0.20163718
+  - 0.12406991
+  - 0.2040001
+  - 0.4122506
+  - 0.37737983
+  - 0.20650853
+  - 0.34958515
+  - 0.33206907
+  - 0.19584584
+  - 0.42301142
+  - 0.26455554
+  - 0.32576093
+  - 0.37520146
+  - 0.24572046
+  - 0.17859259
+  - 0.14078805
+  - 0.2888737
+  - 0.20995606
+  - 0.1268025
+  - 0.14223313
+  - 0.17699799
+  - 0.055738658
+  - 0.40341437
+  - 0.31242174
+  - 0.32803532
+  - 0.24181888
+  - 0.32562777
+  - 0.39002383
+  - 0.36351046
+  - 0.27396867
+  - 0.41935733
+  - 0.37313208
+  - 0.29532993
+  - 0.35681745
+  - 0.26784956
+  - 0.21214242
+  - 0.19884206
+  - 0.37201566
+  - 0.39013538
+  - 0.26466402
+  - 0.36544204
+  - 0.27941093
+  - 0.22883311
+  - 0.22433998
+  - 0.21326812
+  - 0.41455784
+  - 0.3777335
+  - 0.2811388
+  - 0.34850714
+  - 0.3527688
+  - 0.23357078
+  - 0.41016194
+  - 0.35899812
+  - 0.33012423
+  - 0.37432757
+  - 0.30538878
+  - 0.26475066
+  - 0.18380035
+  - 0.3364452
+  - 0.33925125
+  - 0.2268727
+  - 0.3719672
+  - 0.284939
+  - 0.22585037
+  - 0.3931032
+  - 0.3218185
+  - 0.35636276
+  - 0.3143482
+  - 0.34884393
+  - 0.3753481
+  - 0.35553548
+  - 0.25836942
+  - 0.41077983
+  - 0.37104365
+  - 0.33398426
+  - 0.37691444
+  - 0.31651494
+  - 0.26532218
+  - 0.1596595
+  - 0.34499532
+  - 0.4060599
+  - 0.25121763
+  - 0.36310202
+  - 0.296998
+  - 0.26963568
+  - 0.21000372
+  - 0.19489275
+  - 0.39547598
+  - 0.39032748
+  - 0.29919472
+  - 0.33021337
+  - 0.37005994
+  - 0.25461966
+  - 0.41611618
+  - 0.36435553
+  - 0.2932076
+  - 0.3830845
+  - 0.28694656
+  - 0.2648049
+  - 0.19661944
+  - 0.30637217
+  - 0.3656964
+  - 0.23008582
+  - 0.3675792
+  - 0.31101272
+  - 0.236182
+  - 0.3842938
+  - 0.33257896
+  - 0.31187385
+  - 0.32190692
+  - 0.31326422
+  - 0.39697906
+  - 0.37646478
+  - 0.29192606
+  - 0.40458485
+  - 0.3348396
+  - 0.2504157
+  - 0.38244355
+  - 0.30906302
+  - 0.20476404
+  - 0.14458385
+  - 0.33002532
+  - 0.3886879
+  - 0.22184998
+  - 0.37501407
+  - 0.30996934
+  - 0.23044686
+  - 0.16761065
+  - 0.24234371
+  - 0.39567846
+  - 0.41704473
+  - 0.3412912
+  - 0.3368324
+  - 0.3664536
+  - 0.27557918
+  - 0.4035962
+  - 0.37404013
+  - 0.2749851
+  - 0.41361105
+  - 0.33181834
+  - 0.2874276
+  - 0.2534788
+  - 0.28280666
+  - 0.35296008
+  - 0.2019126
+  - 0.3915414
+  - 0.33801627
+  - 0.2982148
+  - 0.3931917
+  - 0.38663265
+  - 0.36456463
+  - 0.19685946
+  - 0.11826574
+  - 0.22907239
+  - 0.18278876
+  - 0.1642329
+  - 0.13909358
+  - 0.18824159
+  - 0.24383861
+  - 0.16897692
+  - 0.099267624
+  - 0.117508635
+  - 0.22670087
+  - 0.19269814
+  - 0.20693287
+  - 0.21103926
+  - 0.23332247
+  - 0.16190594
+  - 0.026458204
+  - 0.19424571
+  - 0.1578188
+  - 0.29684523
+  - 0.34913638
+  - 0.32095388
+  - 0.24362041
+  - 0.3228733
+  - 0.28660357
+  - 0.28021872
+  - 0.31617028
+  - 0.21496853
+  - 0.3322247
+  - 0.3102125
+  - 0.18699746
+  - 0.20018156
+  - 0.20737879
+  - 0.25476044
+  - 0.14333549
+  - 0.14635153
+  - 0.13351057
+  - 0.07052662
+  - 0.3133942
+  - 0.36430687
+  - 0.27057055
+  - 0.3066606
+  - 0.23222786
+  - 0.40903613
+  - 0.3614295
+  - 0.32401875
+  - 0.34589413
+  - 0.37427923
+  - 0.21062529
+  - 0.4243393
+  - 0.30324093
+  - 0.16591948
+  - 0.12607312
+  - 0.32230908
+  - 0.37965214
+  - 0.21943127
+  - 0.381377
+  - 0.3299553
+  - 0.2745084
+  - 0.08738225
+  - 0.047885362
+  - 0.32667854
+  - 0.4122219
+  - 0.32720265
+  - 0.2669878
+  - 0.38817358
+  - 0.31793317
+  - 0.334016
+  - 0.3815799
+  - 0.249923
+  - 0.44089824
+  - 0.34310383
+  - 0.21671201
+  - 0.2469412
+  - 0.32427996
+  - 0.3680203
+  - 0.28740346
+  - 0.36901745
+  - 0.31967854
+  - 0.28252065
+  - 0.32275623
+  - 0.35964194
+  - 0.33253673
+  - 0.36892134
+  - 0.30946845
+  - 0.3927146
+  - 0.35041863
+  - 0.32346594
+  - 0.33198965
+  - 0.37344885
+  - 0.22848383
+  - 0.42231992
+  - 0.30435246
+  - 0.1674179
+  - 0.14150931
+  - 0.29146874
+  - 0.37636894
+  - 0.24381544
+  - 0.35508353
+  - 0.34451687
+  - 0.29502568
+  - 0.29552454
+  - 0.33282077
+  - 0.3089131
+  - 0.40067273
+  - 0.32237265
+  - 0.24167274
+  - 0.4014979
+  - 0.32705954
+  - 0.32924265
+  - 0.37462893
+  - 0.27081755
+  - 0.42172116
+  - 0.31197628
+  - 0.19489376
+  - 0.24955192
+  - 0.30238342
+  - 0.33144364
+  - 0.2418836
+  - 0.31830448
+  - 0.35280588
+  - 0.3105791
+  - 0.27528977
+  - 0.37251157
+  - 0.2844418
+  - 0.2891822
+  - 0.16384102
+  - 0.3888581
+  - 0.37892
+  - 0.34926435
+  - 0.2935318
+  - 0.38552147
+  - 0.2557677
+  - 0.40186644
+  - 0.3092755
+  - 0.19155762
+  - 0.16095518
+  - 0.26077276
+  - 0.3845936
+  - 0.2784552
+  - 0.3457743
+  - 0.34979776
+  - 0.29569224
+  - 0.12837096
+  - 0.05692721
+  - 0.2776494
+  - 0.41763747
+  - 0.33123595
+  - 0.24812111
+  - 0.40693784
+  - 0.35224053
+  - 0.2989495
+  - 0.40002626
+  - 0.28504887
+  - 0.3998002
+  - 0.32054082
+  - 0.24825956
+  - 0.27302155
+  - 0.28913397
+  - 0.38497508
+  - 0.29022425
+  - 0.33036807
+  - 0.3425448
+  - 0.2915617
+  - 0.28189623
+  - 0.36673972
+  - 0.302017
+  - 0.3822834
+  - 0.30680135
+  - 0.35185882
+  - 0.35436928
+  - 0.3366547
+  - 0.2805622
+  - 0.36978817
+  - 0.28702787
+  - 0.3687678
+  - 0.32478672
+  - 0.17974001
+  - 0.18230517
+  - 0.23109601
+  - 0.38366997
+  - 0.29237834
+  - 0.3184904
+  - 0.36340946
+  - 0.28637573
+  - 0.16973299
+  - 0.058194067
+  - 0.25331134
+  - 0.41606668
+  - 0.33847615
+  - 0.24177611
+  - 0.37515604
+  - 0.33340782
+  - 0.2719494
+  - 0.39007077
+  - 0.27494094
+  - 0.38922396
+  - 0.33855116
+  - 0.19100523
+  - 0.21285489
+  - 0.20119244
+  - 0.23280263
+  - 0.22434334
+  - 0.2183478
+  - 0.2841664
+  - 0.27465314
+  - 0.28002167
+  - 0.40966892
+  - 0.30653962
+  - 0.31067157
+  - 0.26543134
+  - 0.3675818
+  - 0.40401775
+  - 0.37281072
+  - 0.30347013
+  - 0.40708345
+  - 0.33206108
+  - 0.34971815
+  - 0.35645717
+  - 0.24828474
+  - 0.23905028
+  - 0.23480162
+  - 0.40601963
+  - 0.3349471
+  - 0.3230103
+  - 0.37189308
+  - 0.3224232
+  - 0.23831828
+  - 0.15499263
+  - 0.24552158
+  - 0.42532462
+  - 0.37331405
+  - 0.27680227
+  - 0.38733774
+  - 0.3732349
+  - 0.29964435
+  - 0.41137725
+  - 0.346854
+  - 0.37173066
+  - 0.37827027
+  - 0.30312598
+  - 0.30240974
+  - 0.26921165
+  - 0.38137764
+  - 0.35239232
+  - 0.31072617
+  - 0.36529174
+  - 0.29741144
+  - 0.20722862
+  - 0.44437614
+  - 0.3908526
+  - 0.344955
+  - 0.34566158
+  - 0.36794138
+  - 0.3715108
+  - 0.3685662
+  - 0.25036308
+  - 0.4036708
+  - 0.33236787
+  - 0.33154276
+  - 0.36527327
+  - 0.23607251
+  - 0.2350083
+  - 0.19951034
+  - 0.38548315
+  - 0.34056583
+  - 0.275011
+  - 0.37750527
+  - 0.31114128
+  - 0.2627656
+  - 0.4001474
+  - 0.2592359
+  - 0.4216827
+  - 0.38464597
+  - 0.2880573
+  - 0.36616704
+  - 0.3615668
+  - 0.25305566
+  - 0.4048361
+  - 0.37156937
+  - 0.34696215
+  - 0.37701008
+  - 0.25571927
+  - 0.25361565
+  - 0.23590668
+  - 0.3684971
+  - 0.3253412
+  - 0.2614937
+  - 0.3694076
+  - 0.3213552
+  - 0.22906029
+  - 0.4205879
+  - 0.28402355
+  - 0.28944048
+  - 0.28949547
+  - 0.33293977
+  - 0.3726021
+  - 0.36593884
+  - 0.24623564
+  - 0.40137008
+  - 0.34524274
+  - 0.29086098
+  - 0.37840596
+  - 0.2855255
+  - 0.20585133
+  - 0.15832633
+  - 0.39730087
+  - 0.37247387
+  - 0.27514413
+  - 0.3828952
+  - 0.2979777
+  - 0.22870146
+  - 0.08237774
+  - 0.118470535
+  - 0.39946723
+  - 0.3859556
+  - 0.275358
+  - 0.34584793
+  - 0.38209197
+  - 0.2576013
+  - 0.41440263
+  - 0.35447302
+  - 0.30297974
+  - 0.38451558
+  - 0.32196924
+  - 0.2805789
+  - 0.2416488
+  - 0.3647374
+  - 0.37466383
+  - 0.26234314
+  - 0.37544256
+  - 0.31391
+  - 0.25325587
+  - 0.39051065
+  - 0.3512878
+  - 0.3374079
+  - 0.33867064
+  - 0.3636954
+  - 0.37282467
+  - 0.34720433
+  - 0.2582565
+  - 0.40396786
+  - 0.35134286
+  - 0.2567963
+  - 0.3741845
+  - 0.2737659
+  - 0.19770122
+  - 0.15534326
+  - 0.36327568
+  - 0.3856887
+  - 0.23699857
+  - 0.38513717
+  - 0.31923613
+  - 0.26339933
+  - 0.16409482
+  - 0.1636863
+  - 0.4000953
+  - 0.3857819
+  - 0.30926245
+  - 0.32642943
+  - 0.36123422
+  - 0.27589986
+  - 0.3980123
+  - 0.32611796
+  - 0.3085102
+  - 0.42304656
+  - 0.28422818
+  - 0.23572618
+  - 0.23578274
+  - 0.24676038
+  - 0.28483558
+  - 0.23428382
+  - 0.27309126
+  - 0.25116202
+  - 0.20758793
+  - 0.36610645
+  - 0.32951865
+  - 0.29140133
+  - 0.23295105
+  - 0.10077671
+  - 0.19237271
+  - 0.15356147
+  - 0.07433502
+  - 0.3767129
+  - 0.31322685
+  - 0.2851511
+  - 0.12527135
+  - 0.022696242
+  - 0.12885824
+  - 0.1350693
+  - 0.062017623
+  - 0.27550524
+  - 0.17646657
+  - 0.16362834
+  - 0.11616174
+  - 0.12744667
+  - 0.33089656
+  - 0.35645577
+  - 0.28941572
+  - 0.21254274
+  - 0.037033033
+  - 0.18238208
+  - 0.1563594
+  - 0.07863848
+  - 0.3676064
+  - 0.313514
+  - 0.28413746
+  - 0.17544697
+  - 0.10110443
+  - 0.093667634
+  - 0.12147469
+  - 0.12107899
+  - 0.27607906
+  - 0.23344791
+  - 0.13712075
+  - 0.19555217
+  - 0.18354915
+  - 0.30571684
+  - 0.35707778
+  - 0.28760487
+  - 0.22194499
+  - 0.041424662
+  - 0.17689878
+  - 0.16024937
+  - 0.07038777
+  - 0.3511832
+  - 0.3254919
+  - 0.2871854
+  - 0.20951761
+  - 0.21041691
+  - 0.19781451
+  - 0.14364095
+  - 0.055167153
+  - 0.26742166
+  - 0.2107802
+  - 0.19955628
+  - 0.19526586
+  - 0.19964775
+  - 0.20377259
+  - 0.20076038
+  - 0.03418909
+  - 0.43576416
+  - 0.32554
+  - 0.32327732
+  - 0.35476923
+  - 0.27911997
+  - 0.29049692
+  - 0.3693039
+  - 0.327473
+  - 0.11837551
+  - 0.10651266
+  - 0.10758047
+  - 0.10404726
+  - 0.104951985
+  - 0.31973064
+  - 0.34882015
+  - 0.31288335
+  - 0.18433027
+  - 0.15423536
+  - 0.3095804
+  - 0.39301664
+  - 0.3186378
+  - 0.27837923
+  - 0.124900505
+  - 0.20006822
+  - 0.17751636
+  - 0.08797416
+  - 0.30573523
+  - 0.35800242
+  - 0.2842033
+  - 0.18353482
+  - 0.03354955
+  - 0.10067365
+  - 0.1554611
+  - 0.049770087
+  - 0.22326003
+  - 0.22176325
+  - 0.21028975
+  - 0.19197486
+  - 0.09446211
+  - 0.28739583
+  - 0.37086138
+  - 0.2927194
+  - 0.2613227
+  - 0.10601172
+  - 0.17575389
+  - 0.2175483
+  - 0.11998207
+  - 0.29170454
+  - 0.3578064
+  - 0.285674
+  - 0.19143686
+  - 0.10286078
+  - 0.12105932
+  - 0.04813614
+  - 0.11196626
+  - 0.22778334
+  - 0.20165771
+  - 0.23942602
+  - 0.24172843
+  - 0.21336551
+  - 0.2744211
+  - 0.3749906
+  - 0.29714623
+  - 0.26799113
+  - 0.10058862
+  - 0.1543491
+  - 0.1976803
+  - 0.10314657
+  - 0.28743088
+  - 0.35698354
+  - 0.28788975
+  - 0.23431727
+  - 0.18634103
+  - 0.24821885
+  - 0.16269216
+  - 0.05139309
+  - 0.20783453
+  - 0.1561945
+  - 0.108864635
+  - 0.14728017
+  - 0.15789956
+  - 0.14745627
+  - 0.12086521
+  - 0.0035426668
+  - 0.12889037
+  - 0.16324177
+  - 0.13193427
+  - 0.18270591
+  - 0.23184201
+  - 0.2888311
+  - 0.2737314
+  - 0.28050178
+  - 0.28101033
+  - 0.25193694
+  - 0.22479194
+  - 0.20281464
+  - 0.14756703
+  - 0.21406573
+  - 0.19773014
+  - 0.11610206
+  - 0.15013348
+  - 0.15120502
+  - 0.25699598
+  - 0.37196448
+  - 0.2659954
+  - 0.27742314
+  - 0.14223121
+  - 0.3855609
+  - 0.37929156
+  - 0.33689415
+  - 0.27815568
+  - 0.39595506
+  - 0.2405448
+  - 0.3944872
+  - 0.2999557
+  - 0.16075017
+  - 0.20544703
+  - 0.23223765
+  - 0.37154517
+  - 0.26994887
+  - 0.32702404
+  - 0.3442068
+  - 0.2822097
+  - 0.12605885
+  - 0.0056454404
+  - 0.25707313
+  - 0.4169081
+  - 0.32416126
+  - 0.168753
+  - 0.37363094
+  - 0.34748462
+  - 0.26575476
+  - 0.37703118
+  - 0.26830325
+  - 0.3847401
+  - 0.34053388
+  - 0.17715187
+  - 0.22359715
+  - 0.22721404
+  - 0.35370243
+  - 0.2887025
+  - 0.31023937
+  - 0.3270429
+  - 0.26632956
+  - 0.2181039
+  - 0.38690823
+  - 0.31838945
+  - 0.32704782
+  - 0.29814973
+  - 0.37267336
+  - 0.35752508
+  - 0.33199868
+  - 0.25022042
+  - 0.3817022
+  - 0.27072325
+  - 0.3448416
+  - 0.33643314
+  - 0.16823426
+  - 0.16982007
+  - 0.1829652
+  - 0.3690905
+  - 0.29570934
+  - 0.30335787
+  - 0.35003802
+  - 0.28417152
+  - 0.24256091
+  - 0.38519245
+  - 0.28227925
+  - 0.40651676
+  - 0.33571717
+  - 0.18411508
+  - 0.35826182
+  - 0.34266517
+  - 0.2521279
+  - 0.38905865
+  - 0.29028788
+  - 0.35019052
+  - 0.34168908
+  - 0.19222416
+  - 0.24283034
+  - 0.23104042
+  - 0.32739654
+  - 0.30451384
+  - 0.30227587
+  - 0.27166235
+  - 0.16014977
+  - 0.116071016
+  - 0.42338786
+  - 0.28577676
+  - 0.29466456
+  - 0.20444073
+  - 0.3434518
+  - 0.37252757
+  - 0.33720925
+  - 0.24308437
+  - 0.40497646
+  - 0.30637062
+  - 0.34289697
+  - 0.3358304
+  - 0.20864335
+  - 0.21183534
+  - 0.18000716
+  - 0.3800426
+  - 0.31751037
+  - 0.27507508
+  - 0.3580025
+  - 0.2907394
+  - 0.17379396
+  - 0.016625889
+  - 0.19186996
+  - 0.40992528
+  - 0.36144024
+  - 0.21487223
+  - 0.33955765
+  - 0.35286635
+  - 0.22592387
+  - 0.39675385
+  - 0.3199536
+  - 0.32952738
+  - 0.35060674
+  - 0.24233118
+  - 0.23832907
+  - 0.15860754
+  - 0.3734645
+  - 0.29742247
+  - 0.2462149
+  - 0.352578
+  - 0.27631292
+  - 0.19081156
+  - 0.41957536
+  - 0.36119422
+  - 0.32614133
+  - 0.3197211
+  - 0.35455483
+  - 0.35062143
+  - 0.32543838
+  - 0.19737834
+  - 0.39593065
+  - 0.32330853
+  - 0.3022694
+  - 0.3539055
+  - 0.2282089
+  - 0.16868576
+  - 0.09691898
+  - 0.38183805
+  - 0.33710754
+  - 0.2647423
+  - 0.364879
+  - 0.28546762
+  - 0.20356135
+  - 0.013937385
+  - 0.1273357
+  - 0.4144176
+  - 0.39054564
+  - 0.23712356
+  - 0.333435
+  - 0.36123288
+  - 0.208194
+  - 0.41459286
+  - 0.3386235
+  - 0.28479505
+  - 0.38717666
+  - 0.30508462
+  - 0.2535622
+  - 0.1905025
+  - 0.4048818
+  - 0.35892335
+  - 0.28829268
+  - 0.3716843
+  - 0.32312372
+  - 0.26426178
+  - 0.3870581
+  - 0.30889082
+  - 0.28078198
+  - 0.1848203
+  - 0.15544371
+  - 0.15067574
+  - 0.09982198
+  - 0.06390624
+  - 0.12532938
+  - 0.13030152
+  - 0.1097885
+  - 0.12552659
+  - 0.03131542
+  - 0.0058068885
+  - 0.001006779
+  - 0.0013324204
+  - 0.0008449339
+  - 0.010942595
+  - 0.016803084
+  - 0.0005262718
+  - 0.00069441425
+  - 0.00042383347
+  - 0.0008516582
+  - 0.0026111866
+  - 0.00027663982
+  - 0.0003741465
+  - 0.00021301123
+  - 0.00018694477
+  rmsInterval: 0.1
